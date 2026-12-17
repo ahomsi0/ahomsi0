@@ -8,7 +8,7 @@
 
 ## About
 
-I'm a frontend developer at [York Press](https://york-press.com) in Lebanon, building production interfaces in React and TypeScript. Before that, and still on the side, I freelanced across the stack: Shopify storefronts, SaaS products with Go backends, native iOS apps and desktop software.
+I'm a software engineer based in Lebanon. My day job is building production interfaces in React and TypeScript at [York Press](https://york-press.com), and on the side I freelance across the stack: Shopify storefronts, SaaS products with Go backends, native iOS apps and desktop software.
 
 - Building [Benos](https://github.com/benosjs/benos), an open-source fine-grained TypeScript framework
 - Open to select freelance work
