@@ -1,5 +1,5 @@
 <a href="https://www.ahmadhomsi.com">
-  <img src="./assets/banner.svg" alt="Ahmad Homsi, Frontend Developer at York Press" width="100%" />
+  <img src="./assets/banner.svg" alt="Ahmad Homsi, Frontend Developer" width="100%" />
 </a>
 
 <p align="center">
@@ -64,15 +64,11 @@ I'm a frontend developer at [York Press](https://york-press.com) in Lebanon, bui
   <tr>
     <td width="50%" valign="top">
       <a href="https://boo-shop.com"><img src="./assets/boo.jpg" alt="Boo storefront" /></a>
+    </td>
+    <td width="50%" valign="middle">
       <h3>Boo</h3>
       <p>Custom Shopify storefront for a kids' brand: draggable hero slideshow, age-filtered product grids and a seasonal theme switch.</p>
       <p><a href="https://boo-shop.com">Live</a> · <a href="https://www.ahmadhomsi.com/projects/boo">Case study</a></p>
-    </td>
-    <td width="50%" valign="top">
-      <a href="https://www.ahmadhomsi.com/projects/mehyou"><img src="./assets/mehyou.jpg" alt="Mehyou storefront" /></a>
-      <h3>Mehyou</h3>
-      <p>Large Shopify build with a custom mega menu, product bundle engine, Ajax filtering, wishlist and flash deals.</p>
-      <p><a href="https://www.ahmadhomsi.com/projects/mehyou">Case study</a></p>
     </td>
   </tr>
 </table>
