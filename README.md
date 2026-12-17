@@ -3,9 +3,7 @@
 </a>
 
 <p align="center">
-  <a href="https://www.ahmadhomsi.com"><img src="https://img.shields.io/badge/Portfolio-2dd4bf?style=for-the-badge&logo=vercel&logoColor=0c0c0c" alt="Portfolio" /></a>
-  <a href="https://www.linkedin.com/in/ahmad-homsi/"><img src="https://img.shields.io/badge/LinkedIn-111111?style=for-the-badge&logo=linkedin&logoColor=2dd4bf" alt="LinkedIn" /></a>
-  <a href="https://www.ahmadhomsi.com/contact"><img src="https://img.shields.io/badge/Contact-111111?style=for-the-badge&logo=maildotru&logoColor=2dd4bf" alt="Contact" /></a>
+  <a href="https://www.ahmadhomsi.com"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/links/portfolio-dark.svg" /><img src="./assets/links/portfolio-light.svg" alt="Portfolio" height="29" /></picture></a> &nbsp;&nbsp;&nbsp; <a href="https://www.linkedin.com/in/ahmad-homsi/"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/links/linkedin-dark.svg" /><img src="./assets/links/linkedin-light.svg" alt="LinkedIn" height="29" /></picture></a> &nbsp;&nbsp;&nbsp; <a href="https://www.ahmadhomsi.com/contact"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/links/contact-dark.svg" /><img src="./assets/links/contact-light.svg" alt="Contact" height="29" /></picture></a>
 </p>
 
 ## About
@@ -38,13 +36,13 @@ I'm a frontend developer at [York Press](https://york-press.com) in Lebanon, bui
       <a href="https://github.com/benosjs/benos"><img src="./assets/benos.jpg" alt="Benos landing page" /></a>
       <h3>Benos</h3>
       <p>Open-source, TypeScript-first frontend framework. Components run once, signals update the DOM directly, and the same components render and stream on the server.</p>
-      <p><a href="https://github.com/benosjs/benos">Repo</a> · <a href="https://www.npmjs.com/package/@benosjs/core">npm</a> · <a href="https://www.ahmadhomsi.com/projects/benos">Case study</a></p>
+      <p><a href="https://github.com/benosjs/benos"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/links/repo-dark.svg" /><img src="./assets/links/repo-light.svg" alt="Repo" height="24" /></picture></a> &nbsp;&nbsp; <a href="https://www.npmjs.com/package/@benosjs/core"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/links/npm-dark.svg" /><img src="./assets/links/npm-light.svg" alt="npm" height="24" /></picture></a> &nbsp;&nbsp; <a href="https://www.ahmadhomsi.com/projects/benos"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/links/case-study-dark.svg" /><img src="./assets/links/case-study-light.svg" alt="Case study" height="24" /></picture></a></p>
     </td>
     <td width="50%" valign="top">
       <a href="https://github.com/ahomsi0/Marven"><img src="./assets/marven.jpg" alt="Marven desktop app" /></a>
       <h3>Marven</h3>
       <p>Open-source AI desktop assistant and coding agent for macOS, Windows and Linux, with a built-in editor, terminal, browser and voice.</p>
-      <p><a href="https://github.com/ahomsi0/Marven">Repo</a> · <a href="https://marven-ah.vercel.app">Site</a> · <a href="https://www.ahmadhomsi.com/projects/marven">Case study</a></p>
+      <p><a href="https://github.com/ahomsi0/Marven"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/links/repo-dark.svg" /><img src="./assets/links/repo-light.svg" alt="Repo" height="24" /></picture></a> &nbsp;&nbsp; <a href="https://marven-ah.vercel.app"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/links/site-dark.svg" /><img src="./assets/links/site-light.svg" alt="Site" height="24" /></picture></a> &nbsp;&nbsp; <a href="https://www.ahmadhomsi.com/projects/marven"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/links/case-study-dark.svg" /><img src="./assets/links/case-study-light.svg" alt="Case study" height="24" /></picture></a></p>
     </td>
   </tr>
   <tr>
@@ -52,13 +50,13 @@ I'm a frontend developer at [York Press](https://york-press.com) in Lebanon, bui
       <a href="https://www.explainthiswebsite.com/"><img src="./assets/etw.jpg" alt="Explain This Website report" /></a>
       <h3>Explain This Website</h3>
       <p>Full-stack SaaS that explains any website in plain English: what it does, what it's built with, how it ranks and what to fix first. Go, React, PostgreSQL.</p>
-      <p><a href="https://www.explainthiswebsite.com/">Live</a> · <a href="https://www.ahmadhomsi.com/projects/explain-the-website">Case study</a></p>
+      <p><a href="https://www.explainthiswebsite.com/"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/links/live-dark.svg" /><img src="./assets/links/live-light.svg" alt="Live" height="24" /></picture></a> &nbsp;&nbsp; <a href="https://www.ahmadhomsi.com/projects/explain-the-website"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/links/case-study-dark.svg" /><img src="./assets/links/case-study-light.svg" alt="Case study" height="24" /></picture></a></p>
     </td>
     <td width="50%" valign="top">
       <a href="https://pixel-forge-ah.vercel.app/"><img src="./assets/pixel-forge.jpg" alt="Pixel Forge studio" /></a>
       <h3>Pixel Forge</h3>
       <p>Browser-based pixel-art studio that turns images into configurable, animated pixel compositions. Canvas, Web Workers, IndexedDB.</p>
-      <p><a href="https://pixel-forge-ah.vercel.app/">Live</a> · <a href="https://www.ahmadhomsi.com/projects/pixel-forge">Case study</a></p>
+      <p><a href="https://pixel-forge-ah.vercel.app/"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/links/live-dark.svg" /><img src="./assets/links/live-light.svg" alt="Live" height="24" /></picture></a> &nbsp;&nbsp; <a href="https://www.ahmadhomsi.com/projects/pixel-forge"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/links/case-study-dark.svg" /><img src="./assets/links/case-study-light.svg" alt="Case study" height="24" /></picture></a></p>
     </td>
   </tr>
   <tr>
@@ -68,12 +66,12 @@ I'm a frontend developer at [York Press](https://york-press.com) in Lebanon, bui
     <td width="50%" valign="middle">
       <h3>Boo</h3>
       <p>Custom Shopify storefront for a kids' brand: draggable hero slideshow, age-filtered product grids and a seasonal theme switch.</p>
-      <p><a href="https://boo-shop.com">Live</a> · <a href="https://www.ahmadhomsi.com/projects/boo">Case study</a></p>
+      <p><a href="https://boo-shop.com"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/links/live-dark.svg" /><img src="./assets/links/live-light.svg" alt="Live" height="24" /></picture></a> &nbsp;&nbsp; <a href="https://www.ahmadhomsi.com/projects/boo"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/links/case-study-dark.svg" /><img src="./assets/links/case-study-light.svg" alt="Case study" height="24" /></picture></a></p>
     </td>
   </tr>
 </table>
 
-<p align="center"><a href="https://www.ahmadhomsi.com/projects">See all projects →</a></p>
+<p align="center"><a href="https://www.ahmadhomsi.com/projects"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/links/all-projects-dark.svg" /><img src="./assets/links/all-projects-light.svg" alt="See all projects" height="26" /></picture></a></p>
 
 ## GitHub activity
 
