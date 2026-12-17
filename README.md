@@ -1,9 +1,9 @@
 <a href="https://www.ahmadhomsi.com">
-  <img src="./assets/banner.svg" alt="Ahmad Homsi, Frontend Developer" width="100%" />
+  <img src="./assets/banner.svg" alt="Ahmad Homsi, Software Engineer" width="100%" />
 </a>
 
 <p align="center">
-  <a href="https://www.ahmadhomsi.com"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/links/portfolio-dark.svg" /><img src="./assets/links/portfolio-light.svg" alt="Portfolio" height="29" /></picture></a> &nbsp;&nbsp;&nbsp; <a href="https://www.linkedin.com/in/ahmad-homsi/"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/links/linkedin-dark.svg" /><img src="./assets/links/linkedin-light.svg" alt="LinkedIn" height="29" /></picture></a> &nbsp;&nbsp;&nbsp; <a href="https://www.ahmadhomsi.com/contact"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/links/contact-dark.svg" /><img src="./assets/links/contact-light.svg" alt="Contact" height="29" /></picture></a>
+  <a href="https://www.ahmadhomsi.com"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/links/portfolio-dark.svg" /><img src="./assets/links/portfolio-light.svg" alt="Portfolio" height="21" /></picture></a> &nbsp;&nbsp; <a href="https://www.linkedin.com/in/ahmad-homsi/"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/links/linkedin-dark.svg" /><img src="./assets/links/linkedin-light.svg" alt="LinkedIn" height="21" /></picture></a> &nbsp;&nbsp; <a href="https://www.ahmadhomsi.com/contact"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/links/contact-dark.svg" /><img src="./assets/links/contact-light.svg" alt="Contact" height="21" /></picture></a>
 </p>
 
 ## About
