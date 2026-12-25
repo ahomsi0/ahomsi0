@@ -28,54 +28,14 @@ I'm a software engineer based in Lebanon. My day job is building production inte
   <img src="https://img.shields.io/badge/Electron-111111?style=for-the-badge&logo=electron&logoColor=2dd4bf" alt="Electron" />
 </p>
 
-## Featured work
+## Projects
 
-<table>
-  <tr>
-    <td width="50%" valign="top">
-      <a href="https://github.com/benosjs/benos"><img src="./assets/benos.jpg" alt="Benos landing page" /></a>
-      <h3>Benos</h3>
-      <p>Open-source, TypeScript-first frontend framework. Components run once, signals update the DOM directly, and the same components render and stream on the server.</p>
-      <p><a href="https://github.com/benosjs/benos"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/links/repo-dark.svg" /><img src="./assets/links/repo-light.svg" alt="Repo" height="24" /></picture></a> &nbsp;&nbsp; <a href="https://www.npmjs.com/package/@benosjs/core"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/links/npm-dark.svg" /><img src="./assets/links/npm-light.svg" alt="npm" height="24" /></picture></a> &nbsp;&nbsp; <a href="https://www.ahmadhomsi.com/projects/benos"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/links/case-study-dark.svg" /><img src="./assets/links/case-study-light.svg" alt="Case study" height="24" /></picture></a></p>
-    </td>
-    <td width="50%" valign="top">
-      <a href="https://github.com/ahomsi0/Marven"><img src="./assets/marven.jpg" alt="Marven desktop app" /></a>
-      <h3>Marven</h3>
-      <p>Open-source AI desktop assistant and coding agent for macOS, Windows and Linux, with a built-in editor, terminal, browser and voice.</p>
-      <p><a href="https://github.com/ahomsi0/Marven"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/links/repo-dark.svg" /><img src="./assets/links/repo-light.svg" alt="Repo" height="24" /></picture></a> &nbsp;&nbsp; <a href="https://marven-ah.vercel.app"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/links/site-dark.svg" /><img src="./assets/links/site-light.svg" alt="Site" height="24" /></picture></a> &nbsp;&nbsp; <a href="https://www.ahmadhomsi.com/projects/marven"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/links/case-study-dark.svg" /><img src="./assets/links/case-study-light.svg" alt="Case study" height="24" /></picture></a></p>
-    </td>
-  </tr>
-  <tr>
-    <td width="50%" valign="top">
-      <a href="https://www.explainthiswebsite.com/"><img src="./assets/etw.jpg" alt="Explain This Website report" /></a>
-      <h3>Explain This Website</h3>
-      <p>Full-stack SaaS that explains any website in plain English: what it does, what it's built with, how it ranks and what to fix first. Go, React, PostgreSQL.</p>
-      <p><a href="https://www.explainthiswebsite.com/"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/links/live-dark.svg" /><img src="./assets/links/live-light.svg" alt="Live" height="24" /></picture></a> &nbsp;&nbsp; <a href="https://www.ahmadhomsi.com/projects/explain-the-website"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/links/case-study-dark.svg" /><img src="./assets/links/case-study-light.svg" alt="Case study" height="24" /></picture></a></p>
-    </td>
-    <td width="50%" valign="top">
-      <a href="https://pixel-forge-ah.vercel.app/"><img src="./assets/pixel-forge.jpg" alt="Pixel Forge studio" /></a>
-      <h3>Pixel Forge</h3>
-      <p>Browser-based pixel-art studio that turns images into configurable, animated pixel compositions. Canvas, Web Workers, IndexedDB.</p>
-      <p><a href="https://pixel-forge-ah.vercel.app/"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/links/live-dark.svg" /><img src="./assets/links/live-light.svg" alt="Live" height="24" /></picture></a> &nbsp;&nbsp; <a href="https://www.ahmadhomsi.com/projects/pixel-forge"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/links/case-study-dark.svg" /><img src="./assets/links/case-study-light.svg" alt="Case study" height="24" /></picture></a></p>
-    </td>
-  </tr>
-  <tr>
-    <td width="50%" valign="top">
-      <a href="https://boo-shop.com"><img src="./assets/boo.jpg" alt="Boo storefront" /></a>
-    </td>
-    <td width="50%" valign="middle">
-      <h3>Boo</h3>
-      <p>Custom Shopify storefront for a kids' brand: draggable hero slideshow, age-filtered product grids and a seasonal theme switch.</p>
-      <p><a href="https://boo-shop.com"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/links/live-dark.svg" /><img src="./assets/links/live-light.svg" alt="Live" height="24" /></picture></a> &nbsp;&nbsp; <a href="https://www.ahmadhomsi.com/projects/boo"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/links/case-study-dark.svg" /><img src="./assets/links/case-study-light.svg" alt="Case study" height="24" /></picture></a></p>
-    </td>
-  </tr>
-</table>
+<p>
+<a href="https://www.ahmadhomsi.com/projects/marven"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/projects/marven-dark.svg" /><img src="./assets/projects/marven-light.svg" alt="Marven: AI desktop assistant and coding agent" width="100%" height="58" /></picture></a>
+<a href="https://www.ahmadhomsi.com/projects/benos"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/projects/benos-dark.svg" /><img src="./assets/projects/benos-light.svg" alt="Benos: fine-grained TypeScript framework" width="100%" height="58" /></picture></a>
+<a href="https://www.ahmadhomsi.com/projects/explain-the-website"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/projects/explain-this-website-dark.svg" /><img src="./assets/projects/explain-this-website-light.svg" alt="Explain This Website: any website, explained in plain English" width="100%" height="58" /></picture></a>
+<a href="https://www.ahmadhomsi.com/projects/pixel-forge"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/projects/pixel-forge-dark.svg" /><img src="./assets/projects/pixel-forge-light.svg" alt="Pixel Forge: turns images into animated pixel art" width="100%" height="58" /></picture></a>
+<a href="https://www.ahmadhomsi.com/projects/boo"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/projects/boo-dark.svg" /><img src="./assets/projects/boo-light.svg" alt="Boo: Shopify storefront for a kids' brand" width="100%" height="58" /></picture></a>
+</p>
 
 <p align="center"><a href="https://www.ahmadhomsi.com/projects"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/links/all-projects-dark.svg" /><img src="./assets/links/all-projects-light.svg" alt="See all projects" height="26" /></picture></a></p>
-
-## GitHub activity
-
-<p align="center">
-  <img height="170" src="https://github-readme-stats.vercel.app/api?username=ahomsi0&show_icons=true&hide=stars&hide_rank=true&hide_title=true&bg_color=0c0c0c&text_color=a3a3a3&icon_color=2dd4bf&border_color=2a2a2a&border_radius=10&disable_animations=true" alt="GitHub stats" />
-  <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=ahomsi0&layout=compact&langs_count=6&hide_title=true&bg_color=0c0c0c&text_color=a3a3a3&title_color=2dd4bf&border_color=2a2a2a&border_radius=10&disable_animations=true" alt="Most used languages" />
-</p>
