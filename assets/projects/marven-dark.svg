@@ -1,4 +1,4 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="100%" height="58" role="img" aria-label="Marven: AI desktop assistant and coding agent. v2.31.0 · 25 Dec">
+<svg xmlns="http://www.w3.org/2000/svg" width="100%" height="58" role="img" aria-label="Marven: AI desktop assistant and coding agent. v2.32.1 · 25 Dec">
 <style>
 text{font:400 14px -apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif;fill:#8b949e}
 .name{font-size:16px;font-weight:700;fill:#e6edf3}
@@ -8,5 +8,5 @@ text{font:400 14px -apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,s
 </style>
 <text class="name" x="0" y="35">Marven</text>
 <text class="text" x="190" y="35">AI desktop assistant and coding agent</text>
-<g class="end"><svg x="100%" overflow="visible"><text class="status new" x="-24" y="35">v2.31.0 · 25 Dec</text><path d="M-12 35l8-8m-6.500 0h6.500v6.500" fill="none" stroke="#2dd4bf" stroke-width="2"/></svg></g>
+<g class="end"><svg x="100%" overflow="visible"><text class="status new" x="-24" y="35">v2.32.1 · 25 Dec</text><path d="M-12 35l8-8m-6.500 0h6.500v6.500" fill="none" stroke="#2dd4bf" stroke-width="2"/></svg></g>
 </svg>
